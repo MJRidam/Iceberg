@@ -65,7 +65,7 @@ body {
     background: linear-gradient(navy, black);
 }
 .secret {
-    height: 200vh;
+    height: 300vh;
     background: linear-gradient(black, darkred, black);
     text-align: center;
     padding-top: 200px;
@@ -86,7 +86,7 @@ body {
 
 .secret p {
     font-size: 18px;
-    color: lightgray;
+    color: crimson;
     margin: 20px;
     line-height: 1.8;
 }
