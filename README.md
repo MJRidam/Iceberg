@@ -1,2 +1,11 @@
 # Iceberg
-Scroll deeper and deeper....
+- This website is made with HTML and CSS.
+- This is an web where we scroll deeper and deeper.
+- We get different information the deeper we get.
+- Scroll deeper and deeper....
+- Level-1 surface
+- Level-2 below the surface
+- Level-3 deep
+- Level-4 dark zone
+- Level-5 the unknown
+- Level-secret ???
