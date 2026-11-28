@@ -1,69 +1,97 @@
-.body{
+
+body {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    color:white;
+    color: white;
+    margin: 0;
 }
-.top{
-    background:linear-gradient(midnightblue, deepskyblue);
-    height:100vh;
-    text-align:center;
-    padding: top 250px;
+
+.top {
+    background: linear-gradient(midnightblue, deepskyblue);
+    height: 100vh;
+    text-align: center;
+    padding-top: 250px;
     box-sizing: border-box;
 }
-.top h1{
+
+.top h1 {
     font-size: 60px;
     text-shadow: 0 0 20px cyan;
 }
-.top p{
+
+.top p {
     font-size: 18px;
-    color:lightblue;
+    color: lightblue;
 }
-   /*making the levels darker as we go down*/
-.levelOne{
-    height:100vh;
-    text-align:center;
-    padding: top 250px;
-    background-color:steelblue;
+
+/* Making the levels darker as we go down */
+
+.levelOne {
+    height: 200vh;
+    text-align: center;
+    padding-top: 250px;
+    background: linear-gradient(steelblue, slateblue);
     box-sizing: border-box;
 }
-.levelTwo{
-    height:100vh;
-    box-sizing: border-box;
-    text-align:center;
-    padding: top 250px;
-    background-color: slateblue;
-}
-.levelThree{
-    height:100vh;
-    box-sizing: border-box;
-    text-align:center;
-    padding:top 250px;
-    background-color:darkslateblue;
-}
-.levelFour{
-    height:100vh;
-    box-sizing: border-box;
-    text-align:center;
-    padding:top 250px;
-    background-color:midnightblue;
-}
-.levelFive{
-    height:100vh;
+
+.levelTwo {
+    height: 200vh;
     box-sizing: border-box;
     text-align: center;
-    padding:top 250px;
-    background-color:black;
+    padding-top: 250px;
+    background: linear-gradient(slateblue, darkslateblue);
 }
-h1{
+
+.levelThree {
+    height: 200vh;
+    box-sizing: border-box;
+    text-align: center;
+    padding-top: 250px;
+    background: linear-gradient(darkslateblue, midnightblue);
+}
+
+.levelFour {
+    height: 200vh;
+    box-sizing: border-box;
+    text-align: center;
+    padding-top: 250px;
+    background: linear-gradient(midnightblue, navy);
+}
+
+.levelFive {
+    height: 200vh;
+    box-sizing: border-box;
+    text-align: center;
+    padding-top: 250px;
+    background: linear-gradient(navy, black);
+}
+
+h1 {
     font-size: 60px;
 }
-h2{
-    font: size 40px;
+
+h2 {
+    font-size: 40px;
     text-shadow: 0 0 10px deepskyblue;
 }
-p{
-    font: size 18px;
+
+p {
+    font-size: 18px;
 }
-h2:hover{
-    color:cyan;
-    transition: 0.3
+
+h2:hover {
+    color: cyan;
+    transition: 0.3s;
+}
+h3{
+    font-size: 25px;
+    color: lightcyan;
+    text-shadow: 0 0 *px deepskyblue;
+}
+.levelOne p,
+.levelTwo p,
+.levelThree p,          
+.levelfour p,
+.levelFive p {
+    line-height: 1.6;
+    margin-bottom: 25px;
 }
