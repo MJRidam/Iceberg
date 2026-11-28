@@ -1,0 +1,49 @@
+.body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:white;
+}
+.top{
+    background:skyblue;
+    height:100vh;
+    text-align:center;
+    padding: top 250px;
+}
+.top h1{
+    font-size: 60px;
+}
+   
+
+
+.levelOne{
+    height:100vh;
+    text-align:center;
+    padding: top 250px;
+    background-color:deepskyblue;
+}
+.levelTwo{
+    height:100vh;
+    text-align:center;
+    padding: top 250px;
+    background-color: steelblue;
+}
+.levelThree{
+    height:100vh;
+    text-align:center;
+    padding:top 250px;
+    background-color:royalblue;
+}
+.levelFour{
+    height:100vh;
+    text-align:center;
+    padding:top 250px;
+    background-color:midnightblue;
+}
+.levelFive{
+    height:100vh;
+    text-align: center;
+    padding:top 250px;
+    background-color:navy;
+}
+h2{
+    font: size 40px;
+}
