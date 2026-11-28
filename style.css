@@ -3,47 +3,67 @@
     color:white;
 }
 .top{
-    background:skyblue;
+    background:linear-gradient(midnightblue, deepskyblue);
     height:100vh;
     text-align:center;
     padding: top 250px;
+    box-sizing: border-box;
 }
 .top h1{
     font-size: 60px;
+    text-shadow: 0 0 20px cyan;
 }
-   
-
-
+.top p{
+    font-size: 18px;
+    color:lightblue;
+}
+   /*making the levels darker as we go down*/
 .levelOne{
     height:100vh;
     text-align:center;
     padding: top 250px;
-    background-color:deepskyblue;
+    background-color:steelblue;
+    box-sizing: border-box;
 }
 .levelTwo{
     height:100vh;
+    box-sizing: border-box;
     text-align:center;
     padding: top 250px;
-    background-color: steelblue;
+    background-color: slateblue;
 }
 .levelThree{
     height:100vh;
+    box-sizing: border-box;
     text-align:center;
     padding:top 250px;
-    background-color:royalblue;
+    background-color:darkslateblue;
 }
 .levelFour{
     height:100vh;
+    box-sizing: border-box;
     text-align:center;
     padding:top 250px;
     background-color:midnightblue;
 }
 .levelFive{
     height:100vh;
+    box-sizing: border-box;
     text-align: center;
     padding:top 250px;
-    background-color:navy;
+    background-color:black;
+}
+h1{
+    font-size: 60px;
 }
 h2{
     font: size 40px;
+    text-shadow: 0 0 10px deepskyblue;
+}
+p{
+    font: size 18px;
+}
+h2:hover{
+    color:cyan;
+    transition: 0.3
 }
