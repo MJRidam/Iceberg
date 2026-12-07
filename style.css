@@ -147,12 +147,14 @@ h3{
     font-size: 25px;
     color: lightcyan;
     text-shadow: 0 0 *px deepskyblue;
+
 }
 .levelOne p,
 .levelTwo p,
 .levelThree p,          
 .levelfour p,
-.levelFive p {
+.levelFive p
+.secret p {
     line-height: 1.6;
     margin-bottom: 25px;
 }
