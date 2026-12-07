@@ -65,7 +65,7 @@ body {
     background: linear-gradient(navy, black);
 }
 .secret {
-    height: 300vh;
+    height: 500vh;
     background: linear-gradient(black, darkred, black);
     text-align: center;
     padding-top: 200px;
@@ -110,6 +110,19 @@ body {
 .back:hover {
     background-color: darkred;
     transition: 0.3s;
+}
+.warningdialog {
+    font-size: 18px;
+    text-align: center;
+    color:black;
+    margin-top: 20px;
+}
+
+.disclaimer {
+    font-size: 14px;
+    color:dimgrey;
+    margin-top: 20px;
+    text-align: center;
 }
 
 h1 {

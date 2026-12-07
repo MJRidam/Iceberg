@@ -1,8 +1,9 @@
 # Iceberg
 - This website is made with HTML and CSS.
 - This is an web where we scroll deeper and deeper.
-- We get different information the deeper we get.
+- We get different information the deeper and darker we get.
 - Scroll deeper and deeper....
+- It is like a level of sea i.e.10m, 100m, etc.
 - Level-1 surface
 - Level-2 below the surface
 - Level-3 deep
